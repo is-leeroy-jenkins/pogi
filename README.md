@@ -22,12 +22,6 @@ SF-133 Forecasting Tool
 
 <table>
 <tr>
-<td align="center">
-<img width="190" height="1" alt=""><br>
-<a href="https://pogi.nicemoss-d8fe9d95.centralus.azurecontainerapps.io">
-<img src="https://img.shields.io/badge/Docker-App-2496ED?logo=docker&logoColor=white" alt="Docker App">
-</a>
-</td>
 
 <td align="center">
 <img width="190" height="1" alt=""><br>
